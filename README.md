@@ -1,0 +1,2 @@
+# Logistic-Curve-as-a-Resolution-Framework-A-Clean-Comparison-Against-the-Classical-Exponential-Model
+We propose the logistic growth model as an operational tool when processes exhibit self-limiting expansion. We present its mathematical formulation, provide a head-to-head comparison against the classical exponential model using information criteria (AIC/BIC) and rolling-origin cross-validation, and include a worked example with a fitted figure.
